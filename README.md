@@ -29,7 +29,7 @@ Terraform atom that provisions a single AWS Lambda function, with tf-label namin
 
 ```hcl
 module "lambda" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-function-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-function-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
